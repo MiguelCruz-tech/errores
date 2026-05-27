@@ -1,8 +1,8 @@
-import { TablaAlumno } from "../models/alumno.model.js"
+import { TablaAlumno } from "../models/maestro.model."
 
 TablaAlumno.create({
     alumno: "Juan",
-    calificacion: 85,
+    calificacion: 85
     materia: "Matematicas"
 })
 

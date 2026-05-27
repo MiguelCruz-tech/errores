@@ -1,14 +1,14 @@
 {
   "name": "aplicaciones_web3",
   "version": "1.0.0",
-  "description": "",
+  "description": ""
   "main": "app.js",
   "type": "module",
   "scripts": {
-    "start": "node app.js",
+    "start": "node app.js"
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keyvords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
@@ -17,4 +17,4 @@
     "express": "^5.2.1",
     "mongoose": "^9.6.2"
   }
-}
+
